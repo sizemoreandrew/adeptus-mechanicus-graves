@@ -1,12 +1,12 @@
 # Adeptus Mechanicus Graves
 
-[Install with Deadlock Mod Manager](https://sizemoreandrew.github.io/adeptus-mechanicus-graves/) · [Download version 1.0.0](https://github.com/sizemoreandrew/adeptus-mechanicus-graves/releases/download/v1.0.0/Adeptus_Mechanicus_Graves_1.0.0.zip) · [Deadlock Mod Manager](https://deadlockmods.app/download)
+[Installation guide](https://sizemoreandrew.github.io/adeptus-mechanicus-graves/) · [Download version 1.0.0](https://github.com/sizemoreandrew/adeptus-mechanicus-graves/releases/download/v1.0.0/Adeptus_Mechanicus_Graves_1.0.0.zip) · [Deadlock Mod Manager](https://deadlockmods.app/download)
 
 ![Adeptus Mechanicus Graves in Deadlock’s hero selection screen](./graves.webp)
 
-To install the download, open **Mods Library → Add mods** and select the ZIP.
+In Deadlock Mod Manager 2.3 or later, open **Mods Library → Add mods** and select the ZIP. Enable **Adeptus Mechanicus Graves** and choose **Launch modded**.
 
-For updates through **Mods Store**, open **Settings → Mods → Mod sources → Add source** and paste this address.
+For updates through **Mods Store** in DMM 2.4 or later, open **Settings → Mods → Mod sources → Add source** and paste this address.
 
 ```text
 https://sizemoreandrew.github.io/adeptus-mechanicus-graves/dmm-source.json
