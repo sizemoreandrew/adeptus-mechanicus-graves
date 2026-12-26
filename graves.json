@@ -1,0 +1,43 @@
+{
+  "id": "adeptus-mechanicus-graves",
+  "title": "Adeptus Mechanicus Graves",
+  "availability": "available",
+  "isNsfw": false,
+  "hero": "graves",
+  "contentType": "skins",
+  "tags": [
+    "Graves",
+    "Adeptus Mechanicus",
+    "Hero skin",
+    "Abilities",
+    "Summons",
+    "Hero select"
+  ],
+  "description": "**Graves kept the smiley pin. Her ghouls got Tesla coils.**\n\nGraves joins the Adeptus Mechanicus. She still wears her school skirt under the red coat, but now she carries a mechanical hand and raises her dead from a working Iron Lung.\n\nOne VPK contains the character, equipment, ability models, summons and hero-select scene. The mod changes visuals only. It keeps the original ability mechanics, damage values and voice lines.\n\n## What changes\n\n- **Graves** — A brass respirator connects to a tank on her back. Bubbles rise through the tank, clear hose and mask chamber as her coat and breathing lines move.\n- **Ossuary Hand** — Graves grips a bone handle beneath an articulated mechanical hand. A green lens sits in the palm and paper seals flutter from the wrist.\n- **Jar of Dead** — The Deadheads become Reliquary servo-skulls with red plating, a glowing optic and exposed machinery.\n- **Grasping Hands** — Vesper hands rise from a cable trench between two relay pillars. Electricity jumps from each skull’s eyepiece to its brass collector.\n- **Borrowed Decree** — The Iron Lung replaces the gravestone. Its pump and flywheel move, bubbles rise behind the glass, and the housing breaks apart when destroyed.\n- **The Conductor** — Each Ghoul becomes a skeletal automaton with a red tabard. Electricity arcs between its shoulder coils.\n- **Hero select** — Hover over Graves to see the Iron Lung, servo-skull and Conductors arranged in a layered scene with a custom Graves wordmark.\n\n## Installation\n\n1. Disable earlier Graves bundles, individual replacements and the separate hero-select add-on.\n2. Select Install in Deadlock Mod Manager, enable Adeptus Mechanicus Graves and choose Launch modded. Restart Deadlock if it was already running.\n3. Hover over Graves in hero select, then try Jar of Dead, Grasping Hands and Borrowed Decree in the Hideout.\n\n## Compatibility and support\n\n- **Conflicts** — Use one replacement per asset. Other Graves skins, weapons, summons, ability models or hero-select mods can override parts of this pack.\n- **Known limitations** — The coat and breathing tubes can clip in some poses. If an update breaks the visuals, disable the mod and restart Deadlock.\n- **Removal** — Disable Adeptus Mechanicus Graves in Mods Library and restart the game. Re-enable any earlier replacements you want to use.\n- **Bug reports** — Please include your game build, the affected ability or pose, other active Graves mods and a screenshot or short clip.\n\n## Credits\n\nValve created Deadlock, Graves, her original model, rig and animations. Games Workshop’s Adeptus Mechanicus inspired the designs. This is an unofficial fan project with no affiliation with or endorsement from Valve or Games Workshop.\n\nThe cover is an in-game screenshot.",
+  "descriptionFormat": "markdown",
+  "images": [
+    "./graves.webp"
+  ],
+  "release": {
+    "id": "release-1.0.0",
+    "contentRevision": "sha256-413e80bfca4bef99d19f8370b4cbf8ce108b78d1342c634a9d0bb094f98f0b77",
+    "version": "1.0.0",
+    "artifacts": [
+      {
+        "id": "graves-vpk",
+        "filename": "Adeptus_Mechanicus_Graves_1.0.0.zip",
+        "format": "zip",
+        "download": {
+          "url": "https://github.com/sizemoreandrew/adeptus-mechanicus-graves/releases/download/v1.0.0/Adeptus_Mechanicus_Graves_1.0.0.zip"
+        },
+        "size": 49418658,
+        "hashes": {
+          "sha256": "413e80bfca4bef99d19f8370b4cbf8ce108b78d1342c634a9d0bb094f98f0b77"
+        }
+      }
+    ],
+    "installation": {
+      "mode": "manual"
+    }
+  }
+}

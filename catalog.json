@@ -1,0 +1,22 @@
+{
+  "snapshotId": "graves-1.0.0-413e80bfca4bef99",
+  "items": [
+    {
+      "id": "adeptus-mechanicus-graves",
+      "title": "Adeptus Mechanicus Graves",
+      "availability": "available",
+      "isNsfw": false,
+      "hero": "graves",
+      "contentType": "skins",
+      "tags": [
+        "Graves",
+        "Adeptus Mechanicus",
+        "Hero skin",
+        "Abilities",
+        "Summons",
+        "Hero select"
+      ],
+      "detailUrl": "./graves.json"
+    }
+  ]
+}

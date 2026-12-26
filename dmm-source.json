@@ -1,0 +1,24 @@
+{
+  "format": "dmm-source",
+  "protocolVersion": "1.0",
+  "sourceId": "adeptus-mechanicus-graves",
+  "name": "Adeptus Mechanicus Graves",
+  "gameId": "deadlock",
+  "catalog": {
+    "kind": "static",
+    "indexUrl": "./catalog.json"
+  },
+  "networkOrigins": {
+    "api": [
+      "https://sizemoreandrew.github.io"
+    ],
+    "downloads": [
+      "https://github.com",
+      "https://release-assets.githubusercontent.com",
+      "https://objects.githubusercontent.com"
+    ],
+    "media": [
+      "https://sizemoreandrew.github.io"
+    ]
+  }
+}
